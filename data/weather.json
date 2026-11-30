@@ -2053,6 +2053,15 @@
       "gust_kmh": 87.1,
       "pressure_hpa": 1005.2,
       "weathercode": 63
+    },
+    "2026-11-29": {
+      "tmax": 15.9,
+      "tmin": 8.3,
+      "precip_mm": 0.1,
+      "wind_kmh": 52.6,
+      "gust_kmh": 100.8,
+      "pressure_hpa": 1013.5,
+      "weathercode": 51
     }
   }
 }
