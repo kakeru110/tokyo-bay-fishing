@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 18:01",
-  "count": 4855,
+  "generated_at": "2026-11-30 21:10",
+  "count": 4856,
   "records": [
     {
       "id": 958,
@@ -111663,6 +111663,29 @@
       "raw_text": "2026年11月30日(月) アマダイ 20～37cm 2～5匹 【釣り場】剣崎沖～久里浜沖 50～90m",
       "id": 4858,
       "fetched_at": "2026-11-30 18:01"
+    },
+    {
+      "funayado": "hiraimaru",
+      "date": "2026-11-30",
+      "course": "タチウオ乗合船",
+      "species": "タチウオ",
+      "species_raw": "タチウオ",
+      "size_min": 70,
+      "size_max": 105,
+      "size_unit": "cm",
+      "qty_min": 2,
+      "qty_max": 8,
+      "qty_unit": "本",
+      "ground_text": "湾奥沖",
+      "depth_text": null,
+      "source_url": "https://www.hiraimaru.net/search/ChokaDetail/383386/",
+      "raw_text": "タチウオ 70-105 cm 2-8 本 天ビンの釣果！肉厚タチウオ主体！ 細切れ反応で苦戦、他船合流後に今日イチの反応 釣り場と水深: 湾奥沖",
+      "lat": 35.55,
+      "lon": 139.85,
+      "geocode_match": "gazetteer",
+      "port": "品川",
+      "id": 4859,
+      "fetched_at": "2026-11-30 21:10"
     }
   ]
 }
