@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 21:10",
-  "count": 4856,
+  "generated_at": "2026-12-01 13:08",
+  "count": 4857,
   "records": [
     {
       "id": 958,
@@ -111686,6 +111686,29 @@
       "port": "品川",
       "id": 4859,
       "fetched_at": "2026-11-30 21:10"
+    },
+    {
+      "funayado": "heisakumaru",
+      "date": "2026-11-30",
+      "course": "ゴモク船",
+      "species": "イシダイ",
+      "species_raw": "イシダイ",
+      "size_min": 23,
+      "size_max": 35,
+      "size_unit": "cm",
+      "qty_min": 0,
+      "qty_max": 5,
+      "qty_unit": "匹",
+      "ground_text": "久里浜沖",
+      "depth_text": "40m",
+      "source_url": "https://heisakumaru.jp/blog.php",
+      "raw_text": "2026年11月30日(月) ゴモク船の釣果 イシダイ 23～35cm 0～5匹 【釣り場】久里浜沖 40m 【水温】17.5℃",
+      "lat": 35.2,
+      "lon": 139.73,
+      "geocode_match": "gazetteer",
+      "port": "久里浜港",
+      "id": 4860,
+      "fetched_at": "2026-12-01 13:08"
     }
   ]
 }
