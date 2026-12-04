@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 18:01",
-  "count": 4899,
+  "generated_at": "2026-12-04 13:10",
+  "count": 4900,
   "records": [
     {
       "id": 958,
@@ -112675,6 +112675,29 @@
       "geocode_match": "gazetteer",
       "id": 4902,
       "fetched_at": "2026-12-03 18:01"
+    },
+    {
+      "funayado": "suzufukumaru",
+      "port": "久里浜",
+      "date": "2026-12-03",
+      "course": "ビシアジ船",
+      "species": "マアジ",
+      "species_raw": "アジ",
+      "size_min": 23,
+      "size_max": 35,
+      "size_unit": "cm",
+      "qty_min": 11,
+      "qty_max": 32,
+      "qty_unit": "匹",
+      "ground_text": null,
+      "depth_text": null,
+      "lat": 35.2207,
+      "lon": 139.7138,
+      "geocode_match": "fallback_port",
+      "source_url": "https://www.suzufukumaru.com/search/ChokaDetail/383541/",
+      "raw_text": "アジ 23-35cm 11-32匹 ショートアジ船で出船。食い渋めで難しく、中型アジ主体で良型アジも交じって拾い釣りでした。外道にサバ、クロムツ",
+      "id": 4903,
+      "fetched_at": "2026-12-04 13:10"
     }
   ]
 }
