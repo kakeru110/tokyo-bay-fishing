@@ -2107,6 +2107,33 @@
       "gust_kmh": 67.0,
       "pressure_hpa": 1017.4,
       "weathercode": 1
+    },
+    "2026-12-05": {
+      "tmax": 16.1,
+      "tmin": 11.0,
+      "precip_mm": 0.0,
+      "wind_kmh": 20.2,
+      "gust_kmh": 44.3,
+      "pressure_hpa": 1017.8,
+      "weathercode": 2
+    },
+    "2026-12-06": {
+      "tmax": 20.9,
+      "tmin": 12.1,
+      "precip_mm": 3.3,
+      "wind_kmh": 37.1,
+      "gust_kmh": 78.8,
+      "pressure_hpa": 1013.5,
+      "weathercode": 53
+    },
+    "2026-12-07": {
+      "tmax": 15.1,
+      "tmin": 12.4,
+      "precip_mm": 5.3,
+      "wind_kmh": 23.7,
+      "gust_kmh": 51.8,
+      "pressure_hpa": 1017.7,
+      "weathercode": 55
     }
   }
 }

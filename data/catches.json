@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 18:01",
-  "count": 4978,
+  "generated_at": "2026-12-08 13:10",
+  "count": 4979,
   "records": [
     {
       "id": 958,
@@ -114492,6 +114492,29 @@
       "geocode_match": "gazetteer",
       "id": 4981,
       "fetched_at": "2026-12-07 18:01"
+    },
+    {
+      "funayado": "tsurikou",
+      "date": "2026-12-08",
+      "course": "午前アジ(第21さくら丸)",
+      "species_raw": "午前アジ",
+      "size_min": 16,
+      "size_max": 28,
+      "size_unit": "cm",
+      "qty_min": 30,
+      "qty_max": 99,
+      "qty_unit": "匹",
+      "ground_text": null,
+      "depth_text": null,
+      "source_url": "https://www.tsurikou.com/search/RealtimeDetail/310551/",
+      "raw_text": "午前アジ 第21さくら丸 16cm〜28cm 30匹〜99匹",
+      "species": "マアジ",
+      "port": "川崎",
+      "lat": 35.517138,
+      "lon": 139.725151,
+      "geocode_match": "fallback_port",
+      "id": 4982,
+      "fetched_at": "2026-12-08 13:10"
     }
   ]
 }
