@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11 18:01",
-  "count": 5025,
+  "generated_at": "2026-12-11 21:10",
+  "count": 5026,
   "records": [
     {
       "id": 958,
@@ -115573,6 +115573,29 @@
       "port": "久里浜・久比里",
       "id": 5028,
       "fetched_at": "2026-12-11 18:01"
+    },
+    {
+      "funayado": "dai3asanagimaru",
+      "date": "2026-12-11",
+      "course": "真鯛五目船",
+      "species_raw": "真鯛",
+      "size_min": null,
+      "size_max": null,
+      "size_unit": null,
+      "qty_min": null,
+      "qty_max": 2,
+      "qty_unit": "枚",
+      "ground_text": null,
+      "depth_text": null,
+      "source_url": "https://dai3-asanagimaru.com/2026/12/11/%e7%9c%9f%e9%af%9b%e4%ba%94%e7%9b%ae%e8%88%b9-437/",
+      "raw_text": "今日は反応あるものの中々口を使ってくれず苦戦しました……。トップ2枚2名！バラシもいくつかありました。他にワラサ、ウマヅラ交じりでした。",
+      "species": "マダイ",
+      "port": "横浜・金沢八景",
+      "lat": 35.330687,
+      "lon": 139.632991,
+      "geocode_match": "fallback_port",
+      "id": 5029,
+      "fetched_at": "2026-12-11 21:10"
     }
   ]
 }
