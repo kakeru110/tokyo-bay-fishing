@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12 18:01",
-  "count": 5056,
+  "generated_at": "2026-12-13 13:10",
+  "count": 5058,
   "records": [
     {
       "id": 958,
@@ -116286,6 +116286,52 @@
       "geocode_match": "gazetteer",
       "id": 5059,
       "fetched_at": "2026-12-12 18:01"
+    },
+    {
+      "funayado": "suzufukumaru",
+      "date": "2026-12-12",
+      "course": "ビシアジ船",
+      "species_raw": "アジ",
+      "species": "マアジ",
+      "size_min": 25,
+      "size_max": 36,
+      "size_unit": "cm",
+      "qty_min": 11,
+      "qty_max": 40,
+      "qty_unit": "匹",
+      "ground_text": null,
+      "depth_text": null,
+      "source_url": "https://www.suzufukumaru.com/search/ChokaDetail/384154/",
+      "raw_text": "アジ 25-36cm 11-40匹 ショートアジ船で出船。潮が澄み難しい状況でした。派手な当たりなく良型アジ主体で拾い釣りでした。",
+      "port": "久里浜",
+      "lat": 35.2207,
+      "lon": 139.7138,
+      "geocode_match": "fallback_port",
+      "id": 5060,
+      "fetched_at": "2026-12-13 13:10"
+    },
+    {
+      "funayado": "iwataya",
+      "date": "2026-12-12",
+      "course": "カワハギ",
+      "species_raw": "カワハギ",
+      "species": "カワハギ",
+      "size_min": 16,
+      "size_max": 27,
+      "size_unit": "cm",
+      "qty_min": 0,
+      "qty_max": 5,
+      "qty_unit": "尾",
+      "ground_text": "竹岡沖",
+      "depth_text": null,
+      "source_url": "https://iwataya-funayado.jp/tsuribune_blog/date/2026/12/13/28690/",
+      "raw_text": "１２/１２(土)カワハギ釣果 ターゲット カワハギ 数 0～5尾 大きさ 16～27cm ポイント 竹岡沖 外道 カサゴ 、 イラ 他",
+      "port": "浦安",
+      "lat": 35.208,
+      "lon": 139.8,
+      "geocode_match": "gazetteer",
+      "id": 5061,
+      "fetched_at": "2026-12-13 13:10"
     }
   ]
 }

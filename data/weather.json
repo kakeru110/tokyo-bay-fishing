@@ -2170,6 +2170,15 @@
       "gust_kmh": 69.1,
       "pressure_hpa": 1018.1,
       "weathercode": 53
+    },
+    "2026-12-12": {
+      "tmax": 15.6,
+      "tmin": 11.1,
+      "precip_mm": 0.9,
+      "wind_kmh": 25.5,
+      "gust_kmh": 51.1,
+      "pressure_hpa": 1024.3,
+      "weathercode": 51
     }
   }
 }
