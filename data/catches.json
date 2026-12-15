@@ -117275,6 +117275,29 @@
       "port": "久里浜・久比里",
       "id": 5102,
       "fetched_at": "2026-12-15 18:00"
+    },
+    {
+      "funayado": "heisakumaru",
+      "date": "2026-12-15",
+      "course": "ゴモク船",
+      "species_raw": "イシダイ",
+      "species": "イシダイ",
+      "size_min": 22,
+      "size_max": 38,
+      "size_unit": "cm",
+      "qty_min": 0,
+      "qty_max": 2,
+      "qty_unit": "匹",
+      "ground_text": "久里浜沖",
+      "depth_text": "40m",
+      "source_url": "https://heisakumaru.jp/blog.php",
+      "raw_text": "2026年12月15日(火) ゴモク船の釣果 イシダイ 22～38cm 0～2匹 【釣り場】久里浜沖 40m 【水温】20.0℃",
+      "port": "久里浜港",
+      "lat": 35.2,
+      "lon": 139.73,
+      "geocode_match": "gazetteer",
+      "id": 5103,
+      "fetched_at": "2026-12-15 21:10"
     }
   ]
 }
