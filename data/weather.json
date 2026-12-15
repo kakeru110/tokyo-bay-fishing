@@ -2188,6 +2188,15 @@
       "gust_kmh": 54.0,
       "pressure_hpa": 1027.5,
       "weathercode": 53
+    },
+    "2026-12-14": {
+      "tmax": 11.1,
+      "tmin": 8.5,
+      "precip_mm": 22.3,
+      "wind_kmh": 30.1,
+      "gust_kmh": 66.2,
+      "pressure_hpa": 1017.1,
+      "weathercode": 63
     }
   }
 }
