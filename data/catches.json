@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 18:00",
-  "count": 5110,
+  "generated_at": "2026-12-16 21:10",
+  "count": 5112,
   "records": [
     {
       "id": 958,
@@ -117528,6 +117528,52 @@
       "lon": 139.765,
       "id": 5113,
       "fetched_at": "2026-12-16 18:00"
+    },
+    {
+      "funayado": "dai3asanagimaru",
+      "date": "2026-12-16",
+      "course": "真鯛五目船",
+      "species_raw": "真鯛",
+      "species": "マダイ",
+      "size_min": null,
+      "size_max": null,
+      "size_unit": null,
+      "qty_min": 1,
+      "qty_max": 10,
+      "qty_unit": "枚",
+      "ground_text": null,
+      "depth_text": null,
+      "source_url": "https://dai3-asanagimaru.com/2026/12/16/%e7%9c%9f%e9%af%9b%e4%ba%94%e7%9b%ae%e8%88%b9-441/",
+      "raw_text": "今日は反応出たり消えたりしながらも上手くタイミングが合うとポツポツと真鯛が上がりました！1日何となく当たりが続きトップはダントツで10枚！2番手5枚！3枚！2枚！1枚と坊主無く良かったです(^^)当たりはかなり有りましたがバラシも多かったです。他にワラサ、ウマヅラ、ヒラソーダ等が交じりました！",
+      "geocode_match": "fallback_port",
+      "port": "横浜・金沢八景",
+      "lat": 35.330687,
+      "lon": 139.632991,
+      "id": 5114,
+      "fetched_at": "2026-12-16 21:10"
+    },
+    {
+      "funayado": "heisakumaru",
+      "date": "2026-12-16",
+      "course": "ゴモク船",
+      "species_raw": "イシダイ",
+      "species": "イシダイ",
+      "size_min": 28,
+      "size_max": 36,
+      "size_unit": "cm",
+      "qty_min": 0,
+      "qty_max": 2,
+      "qty_unit": "匹",
+      "ground_text": "久里浜沖",
+      "depth_text": "40m",
+      "source_url": "https://heisakumaru.jp/blog.php",
+      "raw_text": "2026年12月16日(水) ゴモク船の釣果 イシダイ 28～36cm 0～2匹 【釣り場】久里浜沖 40m 【水温】18.0℃",
+      "port": "久里浜港",
+      "lat": 35.2,
+      "lon": 139.73,
+      "geocode_match": "gazetteer",
+      "id": 5115,
+      "fetched_at": "2026-12-16 21:10"
     }
   ]
 }
