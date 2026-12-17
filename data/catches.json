@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17 13:07",
-  "count": 5116,
+  "generated_at": "2026-12-17 18:02",
+  "count": 5117,
   "records": [
     {
       "id": 958,
@@ -117666,6 +117666,29 @@
       "lon": 139.725151,
       "id": 5119,
       "fetched_at": "2026-12-17 13:07"
+    },
+    {
+      "funayado": "yamashitamaru",
+      "date": "2026-12-17",
+      "course": null,
+      "species_raw": "カワハギ",
+      "species": "カワハギ",
+      "size_min": 16,
+      "size_max": 33,
+      "size_unit": "cm",
+      "qty_min": 2,
+      "qty_max": 19,
+      "qty_unit": "匹",
+      "ground_text": "鴨居沖",
+      "depth_text": "20~30m",
+      "source_url": "https://yamashitamaru.jp/blog.php",
+      "raw_text": "2026年12月17日(木) カワハギ 16～33cm 2～19匹 【釣り場】鴨居沖 20~30m 【水温】14.5℃ 本日のトップは19枚",
+      "lat": 35.238,
+      "lon": 139.758,
+      "geocode_match": "gazetteer",
+      "port": "久里浜・久比里",
+      "id": 5120,
+      "fetched_at": "2026-12-17 18:02"
     }
   ]
 }
