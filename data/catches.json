@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26 18:02",
-  "count": 5258,
+  "generated_at": "2026-12-26 21:05",
+  "count": 5260,
   "records": [
     {
       "id": 958,
@@ -120932,6 +120932,52 @@
       "lon": 139.695,
       "id": 5261,
       "fetched_at": "2026-12-26 18:02"
+    },
+    {
+      "funayado": "heisakumaru",
+      "port": "久里浜港",
+      "date": "2026-12-26",
+      "source_url": "https://heisakumaru.jp/blog.php",
+      "size_unit": "cm",
+      "qty_unit": "匹",
+      "geocode_match": "gazetteer",
+      "fetched_at": "2026-12-26 21:05",
+      "id": 5262,
+      "course": "タチウオ船",
+      "species": "タチウオ",
+      "species_raw": "タチウオ",
+      "size_min": 65,
+      "size_max": 102,
+      "qty_min": 5,
+      "qty_max": 23,
+      "ground_text": "走水沖",
+      "depth_text": "65m",
+      "lat": 35.25,
+      "lon": 139.78,
+      "raw_text": "2026年12月26日(土) タチウオ船の釣果 タチウオ 65～102cm 5～23匹 【釣り場】走水沖 65m 【水温】15.5℃"
+    },
+    {
+      "funayado": "heisakumaru",
+      "port": "久里浜港",
+      "date": "2026-12-26",
+      "source_url": "https://heisakumaru.jp/blog.php",
+      "size_unit": "cm",
+      "qty_unit": "匹",
+      "geocode_match": "gazetteer",
+      "fetched_at": "2026-12-26 21:05",
+      "id": 5263,
+      "course": "ゴモク船",
+      "species": "イシダイ",
+      "species_raw": "イシダイ",
+      "size_min": 25,
+      "size_max": 38,
+      "qty_min": 3,
+      "qty_max": 4,
+      "ground_text": "久里浜",
+      "depth_text": "40m",
+      "lat": 35.221,
+      "lon": 139.715,
+      "raw_text": "2026年12月26日(土) ゴモク船の釣果 イシダイ 25～38cm 3～4匹 【釣り場】久里浜 40m 【水温】16.0℃"
     }
   ]
 }
