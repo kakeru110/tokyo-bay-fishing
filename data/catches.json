@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 21:05",
-  "count": 5298,
+  "generated_at": "2026-12-28 13:08",
+  "count": 5300,
   "records": [
     {
       "id": 958,
@@ -121852,6 +121852,52 @@
       "source_url": "https://iwataya-funayado.jp/tsuribune_blog/date/2026/12/27/28760/",
       "raw_text": "１２/２７(日)カワハギ釣果 ターゲット カワハギ 数 1～9尾 大きさ 16～27cm ポイント 竹岡沖 外道 ウマヅラ",
       "fetched_at": "2026-12-27 21:05"
+    },
+    {
+      "id": 5302,
+      "funayado": "suzufukumaru",
+      "port": "久里浜",
+      "date": "2026-12-27",
+      "course": "ビシアジ船",
+      "species": "マアジ",
+      "species_raw": "アジ",
+      "size_min": 25,
+      "size_max": 36,
+      "size_unit": "cm",
+      "qty_min": 13,
+      "qty_max": 61,
+      "qty_unit": "匹",
+      "ground_text": null,
+      "depth_text": null,
+      "lat": 35.2207,
+      "lon": 139.7138,
+      "geocode_match": "fallback_port",
+      "source_url": "https://www.suzufukumaru.com/search/ChokaDetail/385115/",
+      "raw_text": "アジ 25-36cm 13-61匹 ショートアジ船で出船。潮が澄みぎみで、難しい状況でしたが、良型アジ主体で中型、大型アジも交じってポツポツ当たりました。",
+      "fetched_at": "2026-12-28 13:08"
+    },
+    {
+      "id": 5303,
+      "funayado": "miyagawamaru",
+      "port": "木更津",
+      "date": "2026-12-27",
+      "course": "タチウオ（ルアー乗合船）",
+      "species": "タチウオ",
+      "species_raw": "タチウオ",
+      "size_min": 88,
+      "size_max": 118,
+      "size_unit": "cm",
+      "qty_min": 3,
+      "qty_max": 15,
+      "qty_unit": "匹",
+      "ground_text": "川崎沖",
+      "depth_text": "30m",
+      "lat": 35.488,
+      "lon": 139.77,
+      "geocode_match": "gazetteer",
+      "source_url": "https://www.miyagawamaru.co.jp/90667.html",
+      "raw_text": "釣果：３〜１５匹 大きさ：８８〜１１８cm 場所：川崎沖 水深３０ｍ 今日は良型狙いに絞り、みなさん良型多く釣っていただけました。(2026-12-28 05:36投稿、12/27出船分)",
+      "fetched_at": "2026-12-28 13:08"
     }
   ]
 }
