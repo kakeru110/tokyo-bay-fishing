@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31 18:02",
-  "count": 5399,
+  "generated_at": "2027-01-01 21:05",
+  "count": 5401,
   "records": [
     {
       "id": 958,
@@ -124175,6 +124175,52 @@
       "source_url": "https://www.miyagawamaru.co.jp/90717.html",
       "raw_text": "釣果：０～１枚 大きさ：４０～４２㎝ 場所：各堤 アタリ少なく数釣れませんでした。他は、アジとシーバス少し釣れていました。",
       "fetched_at": "2026-12-31 18:02"
+    },
+    {
+      "id": 5403,
+      "funayado": "heisakumaru",
+      "port": "久里浜港",
+      "date": "2026-12-31",
+      "course": "ゴモク船",
+      "species": "イシダイ",
+      "species_raw": "イシダイ",
+      "size_min": 23,
+      "size_max": 38,
+      "size_unit": "cm",
+      "qty_min": 0,
+      "qty_max": 2,
+      "qty_unit": "匹",
+      "ground_text": "久里浜沖",
+      "depth_text": "40m",
+      "lat": 35.2,
+      "lon": 139.73,
+      "geocode_match": "gazetteer",
+      "source_url": "https://heisakumaru.jp/blog.php",
+      "raw_text": "2026年12月31日(木) ゴモク船の釣果 イシダイ 23～38cm 0～2匹 【釣り場】久里浜沖 40m 【水温】16.0℃",
+      "fetched_at": "2027-01-01 21:05"
+    },
+    {
+      "id": 5404,
+      "funayado": "heisakumaru",
+      "port": "久里浜港",
+      "date": "2026-12-31",
+      "course": "ゴモク船",
+      "species": "アマダイ",
+      "species_raw": "アマダイ",
+      "size_min": 40,
+      "size_max": 56,
+      "size_unit": "cm",
+      "qty_min": 0,
+      "qty_max": 1,
+      "qty_unit": "匹",
+      "ground_text": "久里浜沖",
+      "depth_text": "65m",
+      "lat": 35.2,
+      "lon": 139.73,
+      "geocode_match": "gazetteer",
+      "source_url": "https://heisakumaru.jp/blog.php",
+      "raw_text": "2026年12月31日(木) ゴモク船の釣果 アマダイ 40～56cm 0～1匹 【釣り場】久里浜沖 65m 【水温】15.8℃",
+      "fetched_at": "2027-01-01 21:05"
     }
   ]
 }
